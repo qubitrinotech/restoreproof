@@ -1,0 +1,165 @@
+{
+  "adapter": "immich",
+  "contract_version": 1,
+  "expected": {
+    "albums": [
+      {
+        "acl": [
+          {
+            "role": "viewer",
+            "user": "viewer"
+          }
+        ],
+        "alias": "album",
+        "assets": [
+          "asset_01",
+          "asset_02",
+          "asset_03"
+        ],
+        "name": "RestoreProof Synthetic",
+        "owner": "owner"
+      }
+    ],
+    "asset_open": "asset_01",
+    "assets": [
+      {
+        "alias": "asset_01",
+        "byte_size": 842,
+        "media_type": "image/png",
+        "original_file_name": "rp-01.png",
+        "owner": "owner",
+        "path_layout": "immich_nested_upload_v1",
+        "sha256": "86565c3d3533c123c810224ae36f4395772f33e73c44915736b1f4f246cde138"
+      },
+      {
+        "alias": "asset_02",
+        "byte_size": 843,
+        "media_type": "image/png",
+        "original_file_name": "rp-02.png",
+        "owner": "owner",
+        "path_layout": "immich_nested_upload_v1",
+        "sha256": "ffc92816b3e9e5086c6fba89439dbcb4f386d93c5e456f898a0e83c0345b0c69"
+      },
+      {
+        "alias": "asset_03",
+        "byte_size": 843,
+        "media_type": "image/png",
+        "original_file_name": "rp-03.png",
+        "owner": "owner",
+        "path_layout": "immich_nested_upload_v1",
+        "sha256": "08c8a4eec03c194d4bafa46b8af8b6aa791a821bb1f06a3a758e127a23ce6763"
+      },
+      {
+        "alias": "asset_04",
+        "byte_size": 846,
+        "media_type": "image/png",
+        "original_file_name": "rp-04.png",
+        "owner": "owner",
+        "path_layout": "immich_nested_upload_v1",
+        "sha256": "6f9aa3d9ba4c3ddf685dadb48e20d41d0f6ba7583976b2010694fb3750bb6581"
+      },
+      {
+        "alias": "asset_05",
+        "byte_size": 854,
+        "media_type": "image/png",
+        "original_file_name": "rp-05.png",
+        "owner": "owner",
+        "path_layout": "immich_nested_upload_v1",
+        "sha256": "22958a2a26e710f5016e8de57cb29db84faf60048c615aab244dcdfc67ad9321"
+      },
+      {
+        "alias": "asset_06",
+        "byte_size": 856,
+        "media_type": "image/png",
+        "original_file_name": "rp-06.png",
+        "owner": "owner",
+        "path_layout": "immich_nested_upload_v1",
+        "sha256": "d483c1e6de725629ba5c81b6f250953b4a0a53a3c6ebea149cd8692d17de2383"
+      },
+      {
+        "alias": "asset_07",
+        "byte_size": 840,
+        "media_type": "image/png",
+        "original_file_name": "rp-07.png",
+        "owner": "owner",
+        "path_layout": "immich_nested_upload_v1",
+        "sha256": "8736f0af79cd12140289eb3763f22ff94483cf8ce87c4d2995520b4512a071d0"
+      },
+      {
+        "alias": "asset_08",
+        "byte_size": 840,
+        "media_type": "image/png",
+        "original_file_name": "rp-08.png",
+        "owner": "owner",
+        "path_layout": "immich_nested_upload_v1",
+        "sha256": "9426bb1ffc1b3293c84a64603c2e738f72bfe78a64faecc5cf08c21cbe27f30e"
+      }
+    ],
+    "counts": {
+      "albums": 1,
+      "assets": 8,
+      "shared_links": 1,
+      "users": 2
+    },
+    "shared_links": [
+      {
+        "album": "album",
+        "alias": "album_link",
+        "allow_download": true,
+        "allow_upload": false,
+        "expiry": "never",
+        "password_protected": false
+      }
+    ],
+    "users": [
+      {
+        "admin": true,
+        "alias": "owner",
+        "credential_ref": "env:RESTOREPROOF_FIXTURE_OWNER_PASSWORD",
+        "email": "owner@restoreproof.invalid"
+      },
+      {
+        "admin": false,
+        "alias": "viewer",
+        "credential_ref": "env:RESTOREPROOF_FIXTURE_VIEWER_PASSWORD",
+        "email": "viewer@restoreproof.invalid"
+      }
+    ]
+  },
+  "input": {
+    "auth": "local_password",
+    "dump_format": "immich_sql_gz",
+    "external_libraries": false,
+    "storage_template": false
+  },
+  "required_checks": [
+    "schema_version",
+    "users",
+    "login",
+    "assets",
+    "media_links",
+    "asset_open",
+    "album_membership",
+    "album_acl",
+    "shared_link_acl",
+    "asset_hashes"
+  ],
+  "support": {
+    "compose_sha256": "1455e3f474687cb96ecb2eab23a0a7268ac5515b094022c66f3902ceb7f0a564",
+    "compose_size": 2903,
+    "compose_tag_url": "https://raw.githubusercontent.com/immich-app/immich/v3.4.2/docker/docker-compose.yml",
+    "compose_url": "https://github.com/immich-app/immich/releases/download/v3.4.2/docker-compose.yml",
+    "immich_machine_learning_image": "ghcr.io/immich-app/immich-machine-learning:v3.4.2@sha256:739405742a79bd7447227c553bb62ed5491aa36acf00bc667af7f9c93b6fae91",
+    "immich_server_image": "ghcr.io/immich-app/immich-server:v3.4.2@sha256:fc880c1bf665b4aab1e74c15e56ab871225989cd546536e6b77e771869af06bd",
+    "immich_source_commit": "b6b4b80df113656bfa4872cab31c7319e89438a9",
+    "immich_source_tag": "v3.4.2",
+    "immich_version": "v3.4.2",
+    "pgvector_version": "0.8.7",
+    "platform": "linux/amd64",
+    "postgres_image": "ghcr.io/immich-app/postgres:17-vectorchord1.1.1-pgvector0.8.7@sha256:2b8f457726dcb8d5bf079fd1b71d3d11f9633614816ba924c08a6c4c238392cf",
+    "postgres_version": "17.12",
+    "valkey_image": "docker.io/valkey/valkey:9@sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd",
+    "valkey_version": "9",
+    "vectorchord_version": "1.1.1"
+  }
+}

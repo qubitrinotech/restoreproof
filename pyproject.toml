@@ -1,0 +1,39 @@
+[project]
+name = "restoreproof"
+version = "0.0.0"
+description = "Semantic restore verification for disposable Immich stacks"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[project.scripts]
+restoreproof = "restoreproof.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ka5408080-si/restoreproof"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 99
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "ISC", "PERF", "SIM", "UP", "W"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["restoreproof"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
