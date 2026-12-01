@@ -12,7 +12,7 @@ dependencies = []
 restoreproof = "restoreproof.cli:main"
 
 [project.urls]
-Repository = "https://github.com/ka5408080-si/restoreproof"
+Repository = "https://github.com/qubitrinotech/restoreproof"
 
 [build-system]
 requires = ["hatchling"]
